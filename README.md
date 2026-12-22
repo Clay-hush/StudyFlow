@@ -17,16 +17,3 @@ Organize disciplinas e tarefas de estudo e acompanhe seu progresso em um só lug
 - Registrar sessões de estudo e consultar o tempo estudado na semana.
 
 A demonstração permite explorar a interface com dados armazenados no navegador.
-
-## Executar localmente
-
-Requer Node.js 20.19+ na série 20 ou Node.js 22.12+ e npm.
-
-```sh
-npm install
-npm run dev
-```
-
-Abra a URL exibida pelo Vite. A rota inicial abre o painel e `/login.html` abre a tela de entrada e cadastro em React.
-
-Para gerar a versão de publicação em `dist`, execute `npm run build`.
